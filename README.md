@@ -19,8 +19,7 @@ pip install -r requirements.txt
 
 ```bash
 # Run locally
-python run.py --input data.csv --config config.yaml \
-    --output metrics.json --log-file run.log
+python run.py --input data.csv --config config.yaml --output metrics.json --log-file run.log
 ```
 
 ---

@@ -1,9 +1,5 @@
 {
   "version": "v1",
-  "rows_processed": 10000,
-  "metric": "signal_rate",
-  "value": 0.4984,
-  "latency_ms": 16,
-  "seed": 42,
-  "status": "success"
+  "status": "error",
+  "error_message": "Input CSV file is empty."
 }
