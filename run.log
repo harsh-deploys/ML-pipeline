@@ -1,31 +1,17 @@
-2026-02-20 15:28:39 - INFO - Job started
-2026-02-20 15:28:39 - INFO - Config loaded: seed=42, window=5, version=v1
-2026-02-20 15:28:39 - INFO - Data loaded: 10000 rows
-2026-02-20 15:28:39 - INFO - Rolling mean calculated with window=5
-2026-02-20 15:28:39 - INFO - Signals generated
-2026-02-20 15:28:39 - INFO - Metrics: signal_rate=0.4984, rows_processed=10000
-2026-02-20 15:28:39 - INFO - Job completed successfully in 23ms
-2026-02-20 15:30:54 - INFO - Job started
-2026-02-20 15:30:54 - INFO - Config loaded: seed=42, window=5, version=v1
-2026-02-20 15:30:54 - INFO - Data loaded: 10000 rows
-2026-02-20 15:30:54 - INFO - Rolling mean calculated with window=5
-2026-02-20 15:30:54 - INFO - Signals generated
-2026-02-20 15:30:54 - INFO - Metrics: signal_rate=0.4984, rows_processed=10000
-2026-02-20 15:30:54 - INFO - Job completed successfully in 24ms
-2026-02-20 15:31:45 - INFO - Job started
-2026-02-20 15:31:45 - INFO - Config loaded: seed=42, window=5, version=v1
-2026-02-20 15:31:45 - INFO - Data loaded: 10000 rows
-2026-02-20 15:31:45 - INFO - Rolling mean calculated with window=5
-2026-02-20 15:31:45 - INFO - Signals generated
-2026-02-20 15:31:45 - INFO - Metrics: signal_rate=0.4984, rows_processed=10000
-2026-02-20 15:31:45 - INFO - Job completed successfully in 41ms
-2026-02-20 15:41:43 - INFO - Job started
-2026-02-20 15:41:43 - INFO - Config loaded: seed=42, window=5, version=v1
-2026-02-20 15:41:43 - INFO - Data loaded: 10000 rows
-2026-02-20 15:41:43 - INFO - Rolling mean calculated with window=5
-2026-02-20 15:41:43 - INFO - Signals generated
-2026-02-20 15:41:43 - INFO - Metrics: signal_rate=0.4984, rows_processed=10000
-2026-02-20 15:41:43 - INFO - Job completed successfully in 22ms
-2026-02-20 15:56:33 - INFO - Job started
-2026-02-20 15:56:33 - INFO - Config loaded: seed=42, window=5, version=v1
-2026-02-20 15:56:33 - ERROR - Job failed: Input CSV file is empty.
+2026-02-25 19:07:32 - INFO - Job started
+2026-02-25 19:07:32 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-25 19:07:32 - ERROR - Job failed: Required column 'close' is missing from the dataset.
+2026-02-25 19:22:15 - INFO - Job started
+2026-02-25 19:22:15 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-25 19:22:15 - INFO - Data loaded: 10000 rows
+2026-02-25 19:22:15 - INFO - Rolling mean calculated with window=5
+2026-02-25 19:22:15 - INFO - Signals generated
+2026-02-25 19:22:15 - INFO - Metrics: signal_rate=0.4989, rows_processed=10000
+2026-02-25 19:22:15 - INFO - Job completed successfully in 36ms
+2026-02-25 19:22:22 - INFO - Job started
+2026-02-25 19:22:22 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-25 19:22:22 - INFO - Data loaded: 10000 rows
+2026-02-25 19:22:22 - INFO - Rolling mean calculated with window=5
+2026-02-25 19:22:22 - INFO - Signals generated
+2026-02-25 19:22:22 - INFO - Metrics: signal_rate=0.4989, rows_processed=10000
+2026-02-25 19:22:22 - INFO - Job completed successfully in 26ms
